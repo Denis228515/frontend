@@ -1,0 +1,296 @@
+/* ==========================================================================
+   Лабораторная работа №3. Основы CSS. Селекторы и стилизация текста
+   Единый внешний файл стилей для всех страниц сайта «Карточка студента»
+   ========================================================================== */
+
+:root { /* Псевдокласс, обращается к корневому элементу <html>. В нём объявлены CSS-переменные (custom properties) с цветами, шрифтами и базовым размером. */
+    /* Цветовая схема (CSS custom properties) */
+    --primary-color: #2c3e50;
+    --secondary-color: #ecf0f1;
+    --accent-color: #3498db;
+    --danger-color: #c0392b;
+    --highlight-color: #f1c40f;
+    --text-color: #333333;
+    --bg-color: #f4f6f8;
+
+    /* Шрифты */
+    --font-body: "Roboto", Arial, sans-serif;
+    --font-heading: "Montserrat", Arial, sans-serif;
+
+    /* Базовый размер для rem */
+    --base-size: 16px;
+}
+
+/* Универсальный селектор */
+* {
+    box-sizing: border-box;
+    margin: 0; /* сбрасывает стандартные отступы браузера */
+    padding: 0; /* сбрасывает стандартные отступы браузера */
+}
+
+html {
+    font-size: var(--base-size); /* Задаёт базовый размер шрифта 16px для всего документа. */
+}
+
+/* Базовые стили всего документа */
+body {
+    font-family: var(--font-body); /* шрифт всего документа: Roboto, запасной Arial, sans-serif, наследуется всеми элементами */
+    font-size: 1rem; /* базовый размер 16px относительно html */
+    line-height: 1.5; /* межстрочный интервал */
+    color: var(--text-color); /* тёмно-серый цвет текста */
+    background-color: var(--bg-color); /* светлый фон страницы */
+    padding-bottom: 1rem; /* небольшой отступ снизу */
+}
+
+/* Групповой селектор заголовков */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading); /* отдельный шрифт для заголовков */
+    margin-bottom: 0.6rem; /* отступ под заголовком */
+    line-height: 1.25; /* более плотный межстрочный интервал */
+}
+
+h1 { color: #1a5276; font-size: 2rem; }
+h2 { color: #1e8449; font-size: 1.6rem; }
+h3 { color: #7d3c98; font-size: 1.3rem; }
+h4 { color: #b9770e; font-size: 1.15rem; }
+h5 { color: #2874a6; font-size: 1rem; }
+h6 { color: #566573; font-size: 0.9rem; }
+
+/* Абзацы */
+p {
+    text-align: justify; /* выравнивание по ширине */
+    line-height: 1.5; /* межстрочный интервал */
+    margin-bottom: 0.8rem; /* отступ между абзацами */
+}
+
+.welcome {
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+/* Списки */
+ul {
+    list-style-type: square;
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+ol {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+li {
+    margin-bottom: 0.3rem;
+}
+
+/* Списки определений (используются в about.html) */
+dl {
+    margin: 0.5rem 0 1rem 0;
+}
+
+dt {
+    font-weight: 700;
+    color: #1a5276;
+    margin-top: 0.6rem;
+}
+
+dd {
+    margin-left: 1.5rem;
+    margin-bottom: 0.3rem;
+}
+
+/* Ссылки по умолчанию (для основного текста) */
+a:link {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #6c3483;
+}
+
+a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+a:active {
+    color: var(--danger-color);
+}
+
+/* Шапка сайта */
+header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 1.2rem 2rem;
+    border-bottom: 4px solid var(--accent-color);
+}
+
+#logo {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 0;
+}
+
+/* Навигационное меню */
+nav {
+    background-color: #34495e;
+    padding: 0.5rem 2rem;
+}
+
+/* Горизонтальное меню: работает и с классом .menu, и просто для ul внутри nav */
+nav ul,
+.menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+}
+
+nav li,
+.menu li {
+    margin: 0;
+}
+
+/* Белые ссылки в меню (перекрываем :link и :visited) */
+nav a,
+nav a:link,
+nav a:visited {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:active {
+    background-color: var(--danger-color);
+    color: #ffffff;
+}
+
+/* Основная часть страницы */
+main {
+    max-width: 1000px;
+    margin: 1.5rem auto;
+    padding: 1rem;
+    background-color: #f9fbfd;
+    border: 1px solid #d5dbdb;
+    border-radius: 6px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+/* Секции и статьи */
+section {
+    background-color: #ffffff;
+    padding: 1.25rem;
+    border: 1px solid #d5dbdb;
+    border-radius: 6px;
+}
+
+article {
+    background-color: #fdfefe;
+    padding: 1rem;
+    border-left: 4px solid var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+/* Боковая панель */
+aside {
+    background-color: #eaf2f8;
+    padding: 1rem;
+    border: 1px dashed #5dade2;
+    border-radius: 6px;
+}
+
+/* Изображения и подписи */
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure img,
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #d5dbdb;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #566573;
+    margin-top: 0.4rem;
+    text-align: center;
+}
+
+/* Классы выделения текста */
+.important {
+    color: var(--danger-color);
+    font-weight: 700;
+}
+
+.highlight {
+    background-color: var(--highlight-color);
+    padding: 0 0.2rem;
+}
+
+/* Цитаты */
+blockquote {
+    font-style: italic;
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #8e44ad;
+    background-color: #f5eef8;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Подвал */
+footer {
+    background-color: #1b2631;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 1rem 2rem;
+    margin-top: 1.5rem;
+    border-top: 4px solid var(--accent-color);
+}
+
+footer p {
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+footer a:link,
+footer a:visited {
+    color: #5dade2;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Адаптивность для узких экранов */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul,
+    .menu {
+        flex-direction: column;
+    }
+}
