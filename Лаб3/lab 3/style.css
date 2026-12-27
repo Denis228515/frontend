@@ -34,12 +34,16 @@ html {
 
 /* Базовые стили всего документа */
 body {
-    font-family: var(--font-body); /* шрифт всего документа: Roboto, запасной Arial, sans-serif, наследуется всеми элементами */
-    font-size: 1rem; /* базовый размер 16px относительно html */
-    line-height: 1.5; /* межстрочный интервал */
-    color: var(--text-color); /* тёмно-серый цвет текста */
-    background-color: var(--bg-color); /* светлый фон страницы */
-    padding-bottom: 1rem; /* небольшой отступ снизу */
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+
+    /* Прижимаем подвал к низу окна */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Групповой селектор заголовков */
@@ -182,6 +186,8 @@ nav a:active {
 /* Основная часть страницы */
 main {
     max-width: 1000px;
+    width: 100%;
+    flex: 1 0 auto;          /* занимает всё свободное место по высоте */
     margin: 1.5rem auto;
     padding: 1rem;
     background-color: #f9fbfd;
@@ -190,6 +196,7 @@ main {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 1.5rem;
+    align-items: start;      /* или end / center — как тебе нужно для колонок */
 }
 
 /* Секции и статьи */
@@ -263,7 +270,8 @@ footer {
     color: #ecf0f1;
     text-align: center;
     padding: 1rem 2rem;
-    margin-top: 1.5rem;
+    margin-top: auto;        /* прижимает подвал к самому низу */
+    width: 100%;
     border-top: 4px solid var(--accent-color);
 }
 
