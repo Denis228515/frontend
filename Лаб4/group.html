@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Группа</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="logo">Карточка студента</h1>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">Обо мне</a></li>
+            <li><a href="friends.html">Друзья</a></li>
+            <li><a href="hobbies.html">Увлечения</a></li>
+            <li><a href="group.html">Группа</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Группа</h2>
+
+            <article>
+                <p>
+                    Я учусь на факультете <strong>Программная инженерия</strong> в 1 группе
+                    <span class="highlight">ПИЖ-б-о-26-1</span> (2 подгруппа).
+                </p>
+                <p class="important">
+                    Ниже приведён список студентов нашей подгруппы:
+                </p>
+            </article>
+
+            <h3>Список подгруппы</h3>
+
+            <!-- .students-grid — адаптивная Grid-сетка (auto-fit + minmax) -->
+            <div class="students-grid">
+                <article class="card">Антонова Анна Сергеевна</article>
+                <article class="card">Бабаян Артём Артемович</article>
+                <article class="card">Бахов Тамерлан Алимович</article>
+                <article class="card">Бирюков Егор Александрович</article>
+                <article class="card">Головко Денис Григорьевич</article>
+                <article class="card">Дерябин Иван Евгеньевич</article>
+                <article class="card">Згонников Иван Андреевич</article>
+                <article class="card">Ивлев Владислав Антонович</article>
+                <article class="card">Киркачев Максим Евгеньевич</article>
+                <article class="card">Ковалёв Вадим Евгеньевич</article>
+                <article class="card">Литовка Николай Николаевич</article>
+                <article class="card">Лоиков Владислав Сергеевич</article>
+                <article class="card">Лоскутова Варвара Сергеевна</article>
+                <article class="card">Мартиросов Владимир Самвелович</article>
+                <article class="card">Марьевская Диана Дмитриевна</article>
+            </div>
+
+            <p>
+                Всего в подгруппе <strong>15 человек</strong>. Мы вместе изучаем основы веб-разработки,
+                включая HTML и CSS.
+            </p>
+
+            <blockquote>
+                Учебная группа — это не только совместные лекции и лабораторные, но и командная работа над проектами.
+            </blockquote>
+        </section>
+    </main>
+
+    <!-- aside вынесен наружу: теперь это отдельная зона Grid -->
+    <aside>
+        <h3>Фото группы</h3>
+        <figure>
+            <img src="IMG_20261012_000635.jpg" alt="Фото группы" width="400" height="400">
+            <figcaption>Фото группы</figcaption>
+        </figure>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Мой сайт</p>
+        <p><a href="tel:+79615825181">Позвонить</a></p>
+    </footer>
+</body>
+</html>
+<!-- Название файла: group.html -->
