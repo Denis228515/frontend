@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Друзья</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="logo">Карточка студента</h1>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">Обо мне</a></li>
+            <li><a href="friends.html">Друзья</a></li>
+            <li><a href="hobbies.html">Увлечения</a></li>
+            <li><a href="group.html">Группа</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Друзья</h2>
+
+            <article>
+                <p>
+                    Друзья появляются в разные годы жизни. Первые друзья у меня появились в детском саду.
+                    Потом друзья появились в школе, и некоторые поехали со мной в СКФУ.
+                </p>
+                <p class="important">
+                    В университете тоже появились друзья-одногруппники.
+                </p>
+            </article>
+
+            <h3>Друзья из группы</h3>
+
+            <!-- .friends-grid — Flexbox-контейнер с flex-wrap -->
+            <div class="friends-grid">
+                <article class="friend-card">
+                    <h4>Максим</h4>
+                    <p>Одногруппник, вместе делаем лабораторные.</p>
+                </article>
+
+                <article class="friend-card">
+                    <h4>Егор</h4>
+                    <p>Любит спорт и программирование.</p>
+                </article>
+
+                <article class="friend-card">
+                    <h4>Артем</h4>
+                    <p>Помогает с вёрсткой и CSS.</p>
+                </article>
+
+                <article class="friend-card">
+                    <h4>Влад</h4>
+                    <p>Отвечает за дедлайны и напоминает о сроках.</p>
+                </article>
+            </div>
+
+            <p>
+                <span class="highlight">Дружба и поддержка</span> помогают легче адаптироваться к учёбе в вузе.
+            </p>
+
+            <blockquote>
+                Настоящие друзья познаются не только в беде, но и на первой сессии.
+            </blockquote>
+        </section>
+    </main>
+
+    <!-- aside вынесен наружу: теперь это отдельная зона Grid -->
+    <aside>
+        <h3>Фото друзей</h3>
+        <figure>
+            <img src="IMG_20261012_001025.jpg" alt="Фото друзей" width="400" height="300">
+            <figcaption>Фото друзей</figcaption>
+        </figure>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Мой сайт</p>
+        <p><a href="tel:+79615825181">Позвонить</a></p>
+    </footer>
+</body>
+</html>
+<!-- Название файла: friends.html -->
