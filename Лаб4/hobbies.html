@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Увлечения</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="logo">Карточка студента</h1>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">Обо мне</a></li>
+            <li><a href="friends.html">Друзья</a></li>
+            <li><a href="hobbies.html">Увлечения</a></li>
+            <li><a href="group.html">Группа</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Увлечения</h2>
+            <p>В жизни есть много увлечений, я расскажу о своих.</p>
+
+            <!-- 1. Спортзал -->
+            <article>
+                <h3>1. Занятия в тренажёрном зале</h3>
+                <dl>
+                    <dt>Основные направления тренировок:</dt>
+                    <dd>Тренировка для рук</dd>
+                    <dd>Тренировка для спины</dd>
+                    <dd>Тренировка для ног</dd>
+                </dl>
+                <figure>
+                    <img src="IMG_20261012_003012.jpg" alt="Спортзал">
+                    <figcaption>Тренажёрный зал</figcaption>
+                </figure>
+            </article>
+
+            <!-- 2. Музыка -->
+            <article>
+                <h3>2. Игра на музыкальных инструментах</h3>
+                <p class="important">Музыка помогает отдыхать и переключаться после учёбы.</p>
+
+                <!-- .gallery — адаптивная Grid-сетка карточек (auto-fill + minmax) -->
+                <div class="gallery">
+                    <figure>
+                        <img src="IMG_20261012_003437.jpg" alt="Игра на гитаре">
+                        <figcaption>Игра на гитаре</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="IMG_20261012_003450.jpg" alt="Игра на аккордеоне">
+                        <figcaption>Игра на аккордеоне</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- 3. Компьютерные игры -->
+            <article>
+                <h3>3. Компьютерные игры</h3>
+                <p><span class="highlight">В свободное время</span> иногда играю в компьютерные игры:</p>
+                <ul>
+                    <li>Dota 2</li>
+                    <li>World of Tanks</li>
+                    <li>Granny</li>
+                    <li>Evil Nun: The Broken Mask</li>
+                </ul>
+
+                <!-- .gallery — та же адаптивная сетка, 4 карточки -->
+                <div class="gallery">
+                    <figure>
+                        <img src="Обложка_Dota_2.jpg" alt="Dota 2">
+                        <figcaption>Dota 2</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="27546_IGDB-272x380.jpg" alt="World of Tanks">
+                        <figcaption>World of Tanks</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="unnamed.png" alt="Granny">
+                        <figcaption>Granny</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images.jpg" alt="Evil Nun: The Broken Mask">
+                        <figcaption>Evil Nun: The Broken Mask</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <blockquote>
+                Увлечения делают жизнь разнообразнее и помогают восстанавливать силы после учебных нагрузок.
+            </blockquote>
+        </section>
+    </main>
+
+    <!-- aside вынесен наружу: теперь это отдельная зона Grid -->
+    <aside>
+        <h3>Кратко о хобби</h3>
+        <ul>
+            <li>Спорт и здоровый образ жизни</li>
+            <li>Музыка: гитара и аккордеон</li>
+            <li>Компьютерные игры с друзьями</li>
+        </ul>
+        <p>Все эти занятия помогают совмещать учёбу в СКФУ и отдых.</p>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Мой сайт</p>
+        <p><a href="tel:+79615825181">Позвонить</a></p>
+    </footer>
+</body>
+</html>
+<!-- Название файла: hobbies.html -->
